@@ -47,6 +47,17 @@ schlecht: Manche Spuren laufen über, andere stehen leer. **Alle** Schlangen anz
 Gate qualitativ, jede weitere Auskunft bringt weniger.
 """
 )
+
+# erklaerseite:einfach:start (erzeugt von tools/set_demo_explainer.py (Website-Repo) aus tools/content/explainers/welche-spur-nehmen-erklaert.json, nicht von Hand ändern)
+with st.expander("💬 In einfachen Worten"):
+    st.markdown(
+        """
+An einem Tor mit vielen Spuren hat jede Spur ihre eigene Schlange. Wer eine Spur auslost, gerät oft in eine lange Schlange, während anderswo niemand wartet. Alle Schlangen anzusehen ist aufwendig. Die Demo probiert etwas dazwischen: Jeder Lkw sieht sich nur wenige zufällig ausgewählte Spuren an und stellt sich in die kürzeste dieser Schlangen. Sie zeigt, wie viel schon der zweite Blick bringt, wie wenig die weiteren noch dazu geben, dass man an Toren mit wenigen Spuren länger wartet, als die Rechnung für viele Spuren sagt, und wie weit eine gemeinsame Schlange vorn bleibt. Es ist ein vereinfachtes Modell mit angenommenen Zahlen.
+
+[Ausführlich und verständlich erklärt, mit Fachteil](https://sebastianhanisch.net/welche-spur-nehmen-erklaert.html)
+        """
+    )
+# erklaerseite:einfach:end
 st.caption(
     "Siebtes Stück der Linie „Warteschlangentheorie und Simulation“, aufbauend auf "
     "[mmc-queue-demo](https://sebastianhanisch-mmc-queue-demo.streamlit.app/) (eine gemeinsame Schlange, Erlang C) und "
@@ -221,6 +232,25 @@ st.caption(
 st.markdown("---")
 
 with st.expander("📐 Mathematische Formulierung"):
+    # erklaerseite:lesehilfe:start (erzeugt von tools/set_demo_explainer.py (Website-Repo) aus tools/content/explainers/welche-spur-nehmen-erklaert.json, nicht von Hand ändern)
+    st.markdown(
+        r"""
+**Lesehilfe.** Gegeben sind die Zahl $N$ der Spuren, die Auslastung $\rho$ je Spur und die Zahl $d$ der angesehenen Spuren. Gesucht ist die mittlere Wartezeit eines Lkw, im Grenzwert für viele Spuren und in der Simulation.
+
+| Symbol | Bedeutung |
+|---|---|
+| $N$ | Zahl der Spuren, jede mit eigener Schlange |
+| $\rho$ | Auslastung je Spur; die Lkw kommen insgesamt mit der Rate $N\rho$ an |
+| $d$ | Zahl der Spuren, die ein Lkw zufällig (mit Zurücklegen) ansieht |
+| $s_k$ | Anteil der Spuren mit mindestens $k$ Lkw, der gerade abgefertigte mitgezählt |
+| $W$ | mittlere Verweilzeit (Warten und Abfertigung) in Abfertigungsdauern |
+| $C(N, N\rho)$ | Wahrscheinlichkeit zu warten bei einer gemeinsamen Schlange (Erlang C) |
+| $W_q$ | mittlere Wartezeit bei einer gemeinsamen Schlange |
+
+[Schritt für Schritt erklärt, mit Herleitung und Literatur](https://sebastianhanisch.net/welche-spur-nehmen-erklaert.html#fachleute)
+        """
+    )
+    # erklaerseite:lesehilfe:end
     st.markdown(
         r"""
 **Modell.** $N$ Spuren, je eine FIFO-Schlange, Ankunftsrate $N\rho$ (Poisson), exponentielle Abfertigung mit Mittel 1. Ein Lkw zieht
