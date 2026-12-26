@@ -127,8 +127,8 @@ dieser README.
 - Vvedenskaya, N. D., Dobrushin, R. L., Karpelevich, F. I. (1996): Queueing system with selection of the shortest of two queues: an asymptotic
   approach. *Problems of Information Transmission* 32(1), 15–27 (Grenzwert für viele Spuren, Tail fällt überexponentiell).
 - Mitzenmacher, M. (2001): The power of two choices in randomized load balancing. *IEEE Transactions on Parallel and Distributed Systems*
-  (Fluid-Gleichungen des „Supermarkt-Modells“; d = 2 verbessert die Wartezeit gegenüber d = 1 exponentiell, d = 3 gegenüber d = 2 nur um einen
-  konstanten Faktor).
+  12(10), 1094–1104 (Fluid-Gleichungen des „Supermarkt-Modells“; bei Auslastung gegen 1 verbessert d = 2 die erwartete Verweilzeit gegenüber
+  d = 1 exponentiell, weitere Blicke ändern sie nur um einen konstanten Faktor). Gelesen; Vvedenskaya u. a. sind nach dieser Arbeit zitiert.
 
 ## Lokal ausführen
 
